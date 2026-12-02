@@ -194,6 +194,7 @@ Leetcode Questions
 | [0539-minimum-time-difference](https://github.com/rohitrawat-07/LEETCODE/tree/main/0539-minimum-time-difference/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/rohitrawat-07/LEETCODE/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/rohitrawat-07/LEETCODE/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+| [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/rohitrawat-07/LEETCODE/tree/main/1276-number-of-burgers-with-no-waste-of-ingredients/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/rohitrawat-07/LEETCODE/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1513-number-of-substrings-with-only-1s](https://github.com/rohitrawat-07/LEETCODE/tree/main/1513-number-of-substrings-with-only-1s/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rohitrawat-07/LEETCODE/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
