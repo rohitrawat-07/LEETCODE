@@ -104,6 +104,7 @@ Leetcode Questions
 | [0016-3sum-closest](https://github.com/rohitrawat-07/LEETCODE/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/rohitrawat-07/LEETCODE/tree/main/0018-4sum/) | Medium |
 | [0036-valid-sudoku](https://github.com/rohitrawat-07/LEETCODE/tree/main/0036-valid-sudoku/) | Medium |
+| [0046-permutations](https://github.com/rohitrawat-07/LEETCODE/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/rohitrawat-07/LEETCODE/tree/main/0049-group-anagrams/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/rohitrawat-07/LEETCODE/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rohitrawat-07/LEETCODE/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
@@ -512,6 +513,7 @@ Leetcode Questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/rohitrawat-07/LEETCODE/tree/main/0022-generate-parentheses/) | Medium |
+| [0046-permutations](https://github.com/rohitrawat-07/LEETCODE/tree/main/0046-permutations/) | Medium |
 | [0113-path-sum-ii](https://github.com/rohitrawat-07/LEETCODE/tree/main/0113-path-sum-ii/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
