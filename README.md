@@ -772,6 +772,7 @@ Leetcode Questions
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/rohitrawat-07/LEETCODE/tree/main/0175-combine-two-tables/) | Easy |
 | [0584-find-customer-referee](https://github.com/rohitrawat-07/LEETCODE/tree/main/0584-find-customer-referee/) | Easy |
+| [1148-article-views-i](https://github.com/rohitrawat-07/LEETCODE/tree/main/1148-article-views-i/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
