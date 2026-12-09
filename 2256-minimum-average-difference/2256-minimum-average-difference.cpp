@@ -14,8 +14,8 @@ public:
        int index = n-1;
        for(int i = n-1; i > 0; i--){
          suffix += nums[i];
-         long long x = llabs(prefix[i]-nums[i]);
-          long long ans = llabs((x/i) - (suffix/idx));
+         long long x = abs(prefix[i]-nums[i]);
+          long long ans =abs((x/i) - (suffix/idx));
          idx++;
         if(ans <= mnn){
             mnn = ans;
