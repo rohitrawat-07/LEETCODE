@@ -82,6 +82,7 @@ Leetcode Questions
 | [2405-optimal-partition-of-string](https://github.com/rohitrawat-07/LEETCODE/tree/main/2405-optimal-partition-of-string/) | Medium |
 | [2409-count-days-spent-together](https://github.com/rohitrawat-07/LEETCODE/tree/main/2409-count-days-spent-together/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/rohitrawat-07/LEETCODE/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
+| [2957-remove-adjacent-almost-equal-characters](https://github.com/rohitrawat-07/LEETCODE/tree/main/2957-remove-adjacent-almost-equal-characters/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/rohitrawat-07/LEETCODE/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/rohitrawat-07/LEETCODE/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/rohitrawat-07/LEETCODE/tree/main/3784-minimum-deletion-cost-to-make-all-characters-equal/) | Medium |
@@ -268,6 +269,7 @@ Leetcode Questions
 | [2405-optimal-partition-of-string](https://github.com/rohitrawat-07/LEETCODE/tree/main/2405-optimal-partition-of-string/) | Medium |
 | [2429-minimize-xor](https://github.com/rohitrawat-07/LEETCODE/tree/main/2429-minimize-xor/) | Medium |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/rohitrawat-07/LEETCODE/tree/main/2530-maximal-score-after-applying-k-operations/) | Medium |
+| [2957-remove-adjacent-almost-equal-characters](https://github.com/rohitrawat-07/LEETCODE/tree/main/2957-remove-adjacent-almost-equal-characters/) | Medium |
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/rohitrawat-07/LEETCODE/tree/main/3462-maximum-sum-with-at-most-k-elements/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/rohitrawat-07/LEETCODE/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rohitrawat-07/LEETCODE/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
@@ -707,6 +709,7 @@ Leetcode Questions
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rohitrawat-07/LEETCODE/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/rohitrawat-07/LEETCODE/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/rohitrawat-07/LEETCODE/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
+| [2957-remove-adjacent-almost-equal-characters](https://github.com/rohitrawat-07/LEETCODE/tree/main/2957-remove-adjacent-almost-equal-characters/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
