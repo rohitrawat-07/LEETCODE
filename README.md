@@ -153,6 +153,7 @@ Leetcode Questions
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/rohitrawat-07/LEETCODE/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/rohitrawat-07/LEETCODE/tree/main/2001-number-of-pairs-of-interchangeable-rectangles/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/rohitrawat-07/LEETCODE/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/rohitrawat-07/LEETCODE/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/rohitrawat-07/LEETCODE/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2121-intervals-between-identical-elements](https://github.com/rohitrawat-07/LEETCODE/tree/main/2121-intervals-between-identical-elements/) | Medium |
 | [2256-minimum-average-difference](https://github.com/rohitrawat-07/LEETCODE/tree/main/2256-minimum-average-difference/) | Medium |
@@ -632,6 +633,7 @@ Leetcode Questions
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rohitrawat-07/LEETCODE/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/rohitrawat-07/LEETCODE/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rohitrawat-07/LEETCODE/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/rohitrawat-07/LEETCODE/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -791,6 +793,7 @@ Leetcode Questions
 | ------- | ------- |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/rohitrawat-07/LEETCODE/tree/main/0768-max-chunks-to-make-sorted-ii/) | Hard |
 | [0769-max-chunks-to-make-sorted](https://github.com/rohitrawat-07/LEETCODE/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/rohitrawat-07/LEETCODE/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
