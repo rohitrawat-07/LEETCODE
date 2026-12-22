@@ -44,6 +44,7 @@ Leetcode Questions
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/rohitrawat-07/LEETCODE/tree/main/2593-find-score-of-an-array-after-marking-all-elements/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/rohitrawat-07/LEETCODE/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/rohitrawat-07/LEETCODE/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rohitrawat-07/LEETCODE/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/rohitrawat-07/LEETCODE/tree/main/3784-minimum-deletion-cost-to-make-all-characters-equal/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -85,6 +86,7 @@ Leetcode Questions
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/rohitrawat-07/LEETCODE/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/rohitrawat-07/LEETCODE/tree/main/2957-remove-adjacent-almost-equal-characters/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/rohitrawat-07/LEETCODE/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rohitrawat-07/LEETCODE/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/rohitrawat-07/LEETCODE/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/rohitrawat-07/LEETCODE/tree/main/3784-minimum-deletion-cost-to-make-all-characters-equal/) | Medium |
 ## Counting
@@ -99,6 +101,7 @@ Leetcode Questions
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/rohitrawat-07/LEETCODE/tree/main/2001-number-of-pairs-of-interchangeable-rectangles/) | Medium |
 | [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/rohitrawat-07/LEETCODE/tree/main/2275-largest-combination-with-bitwise-and-greater-than-zero/) | Medium |
 | [2364-count-number-of-bad-pairs](https://github.com/rohitrawat-07/LEETCODE/tree/main/2364-count-number-of-bad-pairs/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rohitrawat-07/LEETCODE/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -273,6 +276,7 @@ Leetcode Questions
 | [2530-maximal-score-after-applying-k-operations](https://github.com/rohitrawat-07/LEETCODE/tree/main/2530-maximal-score-after-applying-k-operations/) | Medium |
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/rohitrawat-07/LEETCODE/tree/main/2957-remove-adjacent-almost-equal-characters/) | Medium |
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/rohitrawat-07/LEETCODE/tree/main/3462-maximum-sum-with-at-most-k-elements/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rohitrawat-07/LEETCODE/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/rohitrawat-07/LEETCODE/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rohitrawat-07/LEETCODE/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rohitrawat-07/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -309,6 +313,7 @@ Leetcode Questions
 | [2545-sort-the-students-by-their-kth-score](https://github.com/rohitrawat-07/LEETCODE/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/rohitrawat-07/LEETCODE/tree/main/2593-find-score-of-an-array-after-marking-all-elements/) | Medium |
 | [3462-maximum-sum-with-at-most-k-elements](https://github.com/rohitrawat-07/LEETCODE/tree/main/3462-maximum-sum-with-at-most-k-elements/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rohitrawat-07/LEETCODE/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rohitrawat-07/LEETCODE/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rohitrawat-07/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/rohitrawat-07/LEETCODE/tree/main/3886-sum-of-sortable-integers/) | Hard |
