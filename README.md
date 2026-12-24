@@ -206,6 +206,7 @@ Leetcode Questions
 | [0380-insert-delete-getrandom-o1](https://github.com/rohitrawat-07/LEETCODE/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0539-minimum-time-difference](https://github.com/rohitrawat-07/LEETCODE/tree/main/0539-minimum-time-difference/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/rohitrawat-07/LEETCODE/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [1137-n-th-tribonacci-number](https://github.com/rohitrawat-07/LEETCODE/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/rohitrawat-07/LEETCODE/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/rohitrawat-07/LEETCODE/tree/main/1276-number-of-burgers-with-no-waste-of-ingredients/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/rohitrawat-07/LEETCODE/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
@@ -721,6 +722,7 @@ Leetcode Questions
 | [0032-longest-valid-parentheses](https://github.com/rohitrawat-07/LEETCODE/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0070-climbing-stairs](https://github.com/rohitrawat-07/LEETCODE/tree/main/0070-climbing-stairs/) | Easy |
 | [0787-cheapest-flights-within-k-stops](https://github.com/rohitrawat-07/LEETCODE/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
+| [1137-n-th-tribonacci-number](https://github.com/rohitrawat-07/LEETCODE/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rohitrawat-07/LEETCODE/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/rohitrawat-07/LEETCODE/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/rohitrawat-07/LEETCODE/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
@@ -821,6 +823,7 @@ Leetcode Questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/rohitrawat-07/LEETCODE/tree/main/0070-climbing-stairs/) | Easy |
+| [1137-n-th-tribonacci-number](https://github.com/rohitrawat-07/LEETCODE/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Randomized
 | Problem Name | Difficulty |
 | ------- | ------- |
