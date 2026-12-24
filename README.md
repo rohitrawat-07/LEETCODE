@@ -202,6 +202,7 @@ Leetcode Questions
 | [0070-climbing-stairs](https://github.com/rohitrawat-07/LEETCODE/tree/main/0070-climbing-stairs/) | Easy |
 | [0172-factorial-trailing-zeroes](https://github.com/rohitrawat-07/LEETCODE/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0223-rectangle-area](https://github.com/rohitrawat-07/LEETCODE/tree/main/0223-rectangle-area/) | Medium |
+| [0319-bulb-switcher](https://github.com/rohitrawat-07/LEETCODE/tree/main/0319-bulb-switcher/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/rohitrawat-07/LEETCODE/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0539-minimum-time-difference](https://github.com/rohitrawat-07/LEETCODE/tree/main/0539-minimum-time-difference/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/rohitrawat-07/LEETCODE/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -824,4 +825,8 @@ Leetcode Questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/rohitrawat-07/LEETCODE/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/rohitrawat-07/LEETCODE/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
