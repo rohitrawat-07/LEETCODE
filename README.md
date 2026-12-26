@@ -47,6 +47,7 @@ Leetcode Questions
 | [3483-unique-3-digit-even-numbers](https://github.com/rohitrawat-07/LEETCODE/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rohitrawat-07/LEETCODE/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/rohitrawat-07/LEETCODE/tree/main/3784-minimum-deletion-cost-to-make-all-characters-equal/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/rohitrawat-07/LEETCODE/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -191,6 +192,7 @@ Leetcode Questions
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rohitrawat-07/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/rohitrawat-07/LEETCODE/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/rohitrawat-07/LEETCODE/tree/main/3784-minimum-deletion-cost-to-make-all-characters-equal/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/rohitrawat-07/LEETCODE/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/rohitrawat-07/LEETCODE/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3886-sum-of-sortable-integers](https://github.com/rohitrawat-07/LEETCODE/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3903-smallest-stable-index-i](https://github.com/rohitrawat-07/LEETCODE/tree/main/3903-smallest-stable-index-i/) | Easy |
@@ -263,6 +265,7 @@ Leetcode Questions
 | [3360-stone-removal-game](https://github.com/rohitrawat-07/LEETCODE/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/rohitrawat-07/LEETCODE/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/rohitrawat-07/LEETCODE/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/rohitrawat-07/LEETCODE/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -324,6 +327,7 @@ Leetcode Questions
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rohitrawat-07/LEETCODE/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rohitrawat-07/LEETCODE/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rohitrawat-07/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/rohitrawat-07/LEETCODE/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3886-sum-of-sortable-integers](https://github.com/rohitrawat-07/LEETCODE/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/rohitrawat-07/LEETCODE/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
 ## Two Pointers
