@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        unordered_map<int , string> m;
+        map<int , string> m;
         int n = bulbs.size();
         for(int i = 0; i < n; i++){
             if(!m.count(bulbs[i])){
@@ -20,7 +20,6 @@ public:
                 ans.push_back(it.first);
             }
         }
-        sort(ans.begin() , ans.end());
         return ans;
     }
 };
