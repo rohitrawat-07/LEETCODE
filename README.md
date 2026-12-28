@@ -199,6 +199,7 @@ Leetcode Questions
 | [3903-smallest-stable-index-i](https://github.com/rohitrawat-07/LEETCODE/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/rohitrawat-07/LEETCODE/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3909-compare-sums-of-bitonic-parts](https://github.com/rohitrawat-07/LEETCODE/tree/main/3909-compare-sums-of-bitonic-parts/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/rohitrawat-07/LEETCODE/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/rohitrawat-07/LEETCODE/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -535,6 +536,7 @@ Leetcode Questions
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/rohitrawat-07/LEETCODE/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
 | [3903-smallest-stable-index-i](https://github.com/rohitrawat-07/LEETCODE/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/rohitrawat-07/LEETCODE/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/rohitrawat-07/LEETCODE/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
