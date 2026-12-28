@@ -124,6 +124,7 @@ Leetcode Questions
 | [0239-sliding-window-maximum](https://github.com/rohitrawat-07/LEETCODE/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/rohitrawat-07/LEETCODE/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/rohitrawat-07/LEETCODE/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0416-partition-equal-subset-sum](https://github.com/rohitrawat-07/LEETCODE/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/rohitrawat-07/LEETCODE/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0506-relative-ranks](https://github.com/rohitrawat-07/LEETCODE/tree/main/0506-relative-ranks/) | Easy |
 | [0532-k-diff-pairs-in-an-array](https://github.com/rohitrawat-07/LEETCODE/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
@@ -730,6 +731,7 @@ Leetcode Questions
 | [0032-longest-valid-parentheses](https://github.com/rohitrawat-07/LEETCODE/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0070-climbing-stairs](https://github.com/rohitrawat-07/LEETCODE/tree/main/0070-climbing-stairs/) | Easy |
 | [0198-house-robber](https://github.com/rohitrawat-07/LEETCODE/tree/main/0198-house-robber/) | Medium |
+| [0416-partition-equal-subset-sum](https://github.com/rohitrawat-07/LEETCODE/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/rohitrawat-07/LEETCODE/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/rohitrawat-07/LEETCODE/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rohitrawat-07/LEETCODE/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -846,4 +848,12 @@ Leetcode Questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0729-my-calendar-i](https://github.com/rohitrawat-07/LEETCODE/tree/main/0729-my-calendar-i/) | Medium |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/rohitrawat-07/LEETCODE/tree/main/0416-partition-equal-subset-sum/) | Medium |
+## 0-1 Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/rohitrawat-07/LEETCODE/tree/main/0416-partition-equal-subset-sum/) | Medium |
 <!---LeetCode Topics End-->
