@@ -127,6 +127,7 @@ Leetcode Questions
 | [0416-partition-equal-subset-sum](https://github.com/rohitrawat-07/LEETCODE/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/rohitrawat-07/LEETCODE/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0506-relative-ranks](https://github.com/rohitrawat-07/LEETCODE/tree/main/0506-relative-ranks/) | Easy |
+| [0518-coin-change-ii](https://github.com/rohitrawat-07/LEETCODE/tree/main/0518-coin-change-ii/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/rohitrawat-07/LEETCODE/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0539-minimum-time-difference](https://github.com/rohitrawat-07/LEETCODE/tree/main/0539-minimum-time-difference/) | Medium |
 | [0648-replace-words](https://github.com/rohitrawat-07/LEETCODE/tree/main/0648-replace-words/) | Medium |
@@ -734,6 +735,7 @@ Leetcode Questions
 | [0070-climbing-stairs](https://github.com/rohitrawat-07/LEETCODE/tree/main/0070-climbing-stairs/) | Easy |
 | [0198-house-robber](https://github.com/rohitrawat-07/LEETCODE/tree/main/0198-house-robber/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/rohitrawat-07/LEETCODE/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0518-coin-change-ii](https://github.com/rohitrawat-07/LEETCODE/tree/main/0518-coin-change-ii/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/rohitrawat-07/LEETCODE/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/rohitrawat-07/LEETCODE/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rohitrawat-07/LEETCODE/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -854,8 +856,13 @@ Leetcode Questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/rohitrawat-07/LEETCODE/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0518-coin-change-ii](https://github.com/rohitrawat-07/LEETCODE/tree/main/0518-coin-change-ii/) | Medium |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/rohitrawat-07/LEETCODE/tree/main/0416-partition-equal-subset-sum/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0518-coin-change-ii](https://github.com/rohitrawat-07/LEETCODE/tree/main/0518-coin-change-ii/) | Medium |
 <!---LeetCode Topics End-->
