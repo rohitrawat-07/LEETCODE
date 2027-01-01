@@ -586,6 +586,7 @@ Leetcode Questions
 | [0209-minimum-size-subarray-sum](https://github.com/rohitrawat-07/LEETCODE/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/rohitrawat-07/LEETCODE/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/rohitrawat-07/LEETCODE/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
+| [0278-first-bad-version](https://github.com/rohitrawat-07/LEETCODE/tree/main/0278-first-bad-version/) | Easy |
 | [0450-delete-node-in-a-bst](https://github.com/rohitrawat-07/LEETCODE/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/rohitrawat-07/LEETCODE/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0538-convert-bst-to-greater-tree](https://github.com/rohitrawat-07/LEETCODE/tree/main/0538-convert-bst-to-greater-tree/) | Medium |
@@ -869,4 +870,8 @@ Leetcode Questions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0518-coin-change-ii](https://github.com/rohitrawat-07/LEETCODE/tree/main/0518-coin-change-ii/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/rohitrawat-07/LEETCODE/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
